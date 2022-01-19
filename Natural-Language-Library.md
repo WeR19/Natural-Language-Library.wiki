@@ -1,40 +1,45 @@
+# Natural Language Library
+
 Welcome to the NLL wiki!
 
-ArnoldC is an imperative programming language where the basic keywords are replaced with quotes from different  Schwarzenegger movies. Parsing is done with [Parboiled](https://github.com/sirthias/parboiled) and [ASM](http://asm.ow2.org/) is used to generate the Java bytecode.
+Natural Language Library is a Python library that helps people code with Python in their native language. The main aim of this project is for the betterment of commoners. Our aim is to create a python library in regional languages. People from different places and of different languages will be able to learn Python programming and can do their work in their native language.
 
 ## Main method
-Every ArnoldC program must have a main method. The form is:
+A Python program doesn't required a main method. The form is just simple:
 ```
-IT'S SHOWTIME
-[statements]
-YOU HAVE BEEN TERMINATED
+କମ୍ପ୍ୟୁଟର_ନାମ()
+[Function]
+
+ତୁମର କମ୍ପ୍ୟୁଟର ନାମ ହେଉଛି: DESKTOP-MRVFB7Q
+[Output]
+
 ```
-The simplest possible ArnoldC program that does nothing
+The simplest possible Python program that print something
 
 
 ```
-IT'S SHOWTIME
-YOU HAVE BEEN TERMINATED
+ମୁଦ୍ରଣ("ନମସ୍କାର ବିଶ୍ୱବାସି")
 ```
 
 ## Statements
 
 ### Printing
-The statement `TALK TO THE HAND` is used to print strings or variables.
+The statement `ମୁଦ୍ରଣ` is used to print strings or variables.
 Printing a string
 ```
-TALK TO THE HAND "happy families are all alike"
+ମୁଦ୍ରଣ "ଜୟ ସାଇରାମ |"
 ```
 Printing a variable
 ```
-TALK TO THE HAND myvar
+ମୁଦ୍ରଣ myvar
 ```
 
 ### Declaring variables
-The only variable type in ArnoldC is a 16bit signed integer. A value must be given to the variable when it is declared.
+Python supports Unicode. You can give any name to your variable, but it must not started with a number or any special characters. A value must be given to the variable when it is declared.
 ```
-HEY CHRISTMAS TREE variablename
-YOU SET US UP initialvalue
+ପ୍ରଥମନାମ = ରାମ
+
+ବୟସ = 15
 ```
 The "macros" `@I LIED` and `@NO PROBLEMO` correspond to the values 0 and 1
 
