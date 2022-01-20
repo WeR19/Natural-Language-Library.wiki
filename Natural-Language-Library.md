@@ -2,7 +2,7 @@
 
 Welcome to the NLL wiki!
 
-Natural Language Library is a Python library that helps people code with Python in their native language. The main aim of this project is for the betterment of commoners. Our aim is to create a python library in regional languages. People from different places and of different languages will be able to learn Python programming and can do their work in their native language.
+Natural language Library ହେଉଛି ଏକ Python ଲାଇବ୍ରେରୀ ଯାହା ଲୋକଙ୍କୁ ମାତୃଭାଷାରେ ପାଇଥନ୍ ସହିତ କୋଡ୍ କରିବାରେ ସାହାଯ୍ୟ କରେ | ସାଧାରଣ ଲୋକଙ୍କ ଉନ୍ନତି ପାଇଁ ଏହି ପ୍ରକଳ୍ପର ମୂଳ ଲକ୍ଷ୍ୟ | ଆମର ଲକ୍ଷ୍ୟ ହେଉଛି ଆଞ୍ଚଳିକ ଭାଷାରେ ଏକ ପାଇଥନ୍ ଲାଇବ୍ରେରୀ ସୃଷ୍ଟି କରିବା | ବିଭିନ୍ନ ସ୍ଥାନ ଏବଂ ବିଭିନ୍ନ ଭାଷାର ଲୋକମାନେ ପାଇଥନ୍ ପ୍ରୋଗ୍ରାମିଂ ଶିଖିବାରେ ସକ୍ଷମ ହେବେ ଏବଂ ସେମାନଙ୍କର ମାତୃଭାଷାରେ ସେମାନଙ୍କର କାର୍ଯ୍ୟ କରିପାରିବେ |
 
 ## Main method
 A Python program doesn't required a main method. The form is just simple:
@@ -33,6 +33,8 @@ Printing a variable
 ```
 ମୁଦ୍ରଣ myvar
 ```
+### Input
+The statement `ନିବେଶ` is used to take input from user.
 
 ### Declaring variables
 Python supports Unicode. You can give any name to your variable, but it must not started with a number or any special characters. A value must be given to the variable when it is declared.
@@ -41,264 +43,341 @@ Python supports Unicode. You can give any name to your variable, but it must not
 
 ବୟସ = 15
 ```
-The "macros" `@I LIED` and `@NO PROBLEMO` correspond to the values 0 and 1
-
-Initialising two variables with the values of 0 and 1
-```
-HEY CHRISTMAS TREE varFalse
-YOU SET US UP @I LIED
-HEY CHRISTMAS TREE varTrue
-YOU SET US UP @NO PROBLEMO
-```
-
-### Assigning variables
-Variable assignment is done using the pattern
-```
-GET TO THE CHOPPER myvar
-HERE IS MY INVITATION firstOperand
-[operations]
-ENOUGH TALK
-```
-The `HERE IS MY INVITATION` sets a value on the top of the stack. The rest of the operations always apply to the current value of the stack which is finally assigned to the `myvar` variable.
-
 #### Arithmetic operations
 Plus
 ```
-GET UP operand
+ଯୋଗ(),ମିଶାଣ()
 ```
 Minus
 ```
-GET DOWN operand
+ବିଯୁକ୍ତ()
 ```
 Multiplication
 ```
-YOU'RE FIRED operand
+ଗୁଣନ()
 ```
 Division
 ```
-HE HAD TO SPLIT operand
+ହରଣ()
 ```
 
 All the arithmetic operations have the same precedence.
 
-**Example** `a = (4 + b) * 2`
+**Example** `ହରଣ(40,2)`
 
 ```
-GET TO THE CHOPPER a
-HERE IS MY INVITATION 4
-GET UP b
-YOU'RE FIRED 2
-ENOUGH TALK
+a=25
+b=25
+ମିଶାଣ(a,b)
 ```
 
-#### Logical operations
+## Sorting
 
-True statements result the value of 1 and false statements the value of 0.
 
-Equal to
-```
-YOU ARE NOT YOU YOU ARE ME operand
-```
-Greater than
-```
-LET OFF SOME STEAM BENNET operand
-```
-Or
-```
-CONSIDER THAT A DIVORCE operand
-```
-And
-```
-KNOCK KNOCK operand
-```
 
-**Example** `a = (b + 5) > c`
+Bubble sort
 ```
-GET TO THE CHOPPER a
-HERE IS MY INVITATION b
-GET UP 5
-LET OFF SOME STEAM BENNET c
-ENOUGH TALK
+କ୍ରମ()
 ```
-**Example** `a = (b || c) && d`
+Merge sort
 ```
-GET TO THE CHOPPER a
-HERE IS MY INVITATION b
-CONSIDER THAT A DIVORCE c
-KNOCK KNOCK d
-ENOUGH TALK
+ଭାଗମିଶାଅକ୍ରମ()
+```
+Insertion sort
+```
+ବଡକ୍ରମ()
+```
+Selection sort
+```
+ଚୟନକ୍ରମ()
 ```
 
-### Condition statements
-The condition branch is executed if the value is anything other than 0.
-#### If
-`if (value) [statements]`
+**Example** `ଭାଗମିଶାଅକ୍ରମ`
 ```
-BECAUSE I'M GOING TO SAY PLEASE value
-[statements]
-YOU HAVE NO RESPECT FOR LOGIC
-```
-#### If Else
-`if (value) [statements] else [statements]`
-```
-BECAUSE I'M GOING TO SAY PLEASE value
-[statements]
-BULLSHIT
-[statements]
-YOU HAVE NO RESPECT FOR LOGIC
+def ଭାଗମିଶାଅକ୍ରମ(unsorted_list):
+   if len(unsorted_list) <= 1:
+      return unsorted_list
+# Find the middle point and devide it
+   middle = len(unsorted_list) // 2
+   left_list = unsorted_list[:middle]
+   right_list = unsorted_list[middle:]
+
+   left_list = ଭାଗମିଶାଅକ୍ରମ(left_list)
+   right_list = ଭାଗମିଶାଅକ୍ରମ(right_list)
+   return list(merge(left_list, right_list))
 ```
 
-**Example**
+### Searching
+These are different searching techniques that are being used .
+
+Linear search
 ```
-if(a) print "a is true"
-else print "a is not true"
+ଖୋଜିବା()
 ```
+Binary search
 ```
-BECAUSE I'M GOING TO SAY PLEASE a
-TALK TO THE HAND "a is true"
-BULLSHIT
-TALK TO THE HAND "a is not true"
-YOU HAVE NO RESPECT FOR LOGIC
+ଶୀଘ୍ରଖୋଜିବା()
+```
+Jump search
+```
+ଅତିକ୍ରମକରିଖୋଜିବା()
+```
+Interpolation Search
+```
+ପ୍ରକ୍ଷେପ()
+```
+Fibonacci Search
+```
+ଫିବୋନାକ୍ସିସନ୍ଧାନ()
 ```
 
-**Example** The value of the condition statement must be calculated beforehand
-`if(a > b) print "a is greater than b"`
+**Example** `ଖୋଜିବା`
 ```
-GET TO THE CHOPPER result
-HERE IS MY INVITATION a
-LET OFF SOME STEAM BENNET b
-ENOUGH TALK
-BECAUSE I'M GOING TO SAY PLEASE result
-TALK TO THE HAND "a is greater b"
-YOU HAVE NO RESPECT FOR LOGIC
-```
-#### While
-```
-STICK AROUND value
-[statements]
-CHILL
-```
-**Example** A full program printing numbers 1-10
-```
-IT'S SHOWTIME
-HEY CHRISTMAS TREE isLessThan10
-YOU SET US UP @NO PROBLEMO
-HEY CHRISTMAS TREE n
-YOU SET US UP 0
-STICK AROUND isLessThan10
-GET TO THE CHOPPER n
-HERE IS MY INVITATION n
-GET UP 1
-ENOUGH TALK
-TALK TO THE HAND n
-GET TO THE CHOPPER isLessThan10
-HERE IS MY INVITATION 10
-LET OFF SOME STEAM BENNET n
-ENOUGH TALK
-CHILL
-YOU HAVE BEEN TERMINATED
+def  ଖୋଜିବା(lys, element):
+    for i in range (len(lys)):
+        if lys[i] == element:
+            return i
+    return -1
 ```
 
-## Methods
-Methods must be defined outside the main method. The method arguments are defined with `I NEED YOUR CLOTHES YOUR BOOTS AND YOUR MOTORCYCLE arg`. The one-liner must be added for each argument separately. `GIVE THESE PEOPLE AIR` at the end of the "method declaration" indicates the method is non-void. `I'LL BE BACK` is the keyword for RETURN and it can take an operand depending whether the method is void or not.
+## Platform and OS Module
 
-A void method
+For Help!
 ```
-LISTEN TO ME VERY CAREFULLY methodName
-[Statements]
-HASTA LA VISTA, BABY
+ସାହାଯ୍ୟ()
 ```
-
-A non-void method that takes two parameters
+For File Size
 ```
-LISTEN TO ME VERY CAREFULLY methodName
-I NEED YOUR CLOTHES YOUR BOOTS AND YOUR MOTORCYCLE arg1
-I NEED YOUR CLOTHES YOUR BOOTS AND YOUR MOTORCYCLE arg2
-GIVE THESE PEOPLE AIR
-[Statements]
-HASTA LA VISTA, BABY
+ଓଜନ(ଫାଇଲ୍ ନାମ)
 ```
-
+Files in folder
+```
+କଣଅଛି(ଫୋଲ୍ଡର ନାମ)
+```
+For Network Info
+```
+ମୁଦ୍ରଣ(ନେଟୱର୍କ_ତଥ୍ୟ)
+```
+For System Name
+```
+କମ୍ପ୍ୟୁଟର_ନାମ()
+```
+For IP address
+```
+କମ୍ପ୍ୟୁଟର_ଠିକଣା()
+```
+For Processor Name
+```
+ମୁଦ୍ରଣ(ସଞ୍ଚାଳକ)
+```
+For Platform Info
+```
+ମୁଦ୍ରଣ(ପରିଚାଳନାନାମସଂସ୍କରଣ)
+```
 ## Feature examples
-More examples can be found from the [test package] (http://github.com/lhartikk/ArnoldC/tree/master/src/test/scala/org/arnoldc)
+କମ୍ପ୍ୟୁଟର_ନାମ()
 
-### Printing squares from 1 to 10
-```
-IT'S SHOWTIME
-HEY CHRISTMAS TREE limit
-YOU SET US UP 10
-HEY CHRISTMAS TREE index
-YOU SET US UP 1
-HEY CHRISTMAS TREE squared
-YOU SET US UP 1
-HEY CHRISTMAS TREE loop
-YOU SET US UP @NO PROBLEMO
-STICK AROUND loop
-GET TO THE CHOPPER squared
-HERE IS MY INVITATION index
-YOU'RE FIRED index
-ENOUGH TALK
-TALK TO THE HAND squared
-GET TO THE CHOPPER loop
-HERE IS MY INVITATION limit
-LET OFF SOME STEAM BENNET index
-ENOUGH TALK
-GET TO THE CHOPPER index
-HERE IS MY INVITATION index
-GET UP 1
-ENOUGH TALK
-CHILL
-YOU HAVE BEEN TERMINATED
-```
-### Declaring a modulo function and using it from the main method
-```
-IT'S SHOWTIME
-HEY CHRISTMAS TREE result1
-YOU SET US UP 0
-HEY CHRISTMAS TREE result2
-YOU SET US UP 0
-HEY CHRISTMAS TREE result3
-YOU SET US UP 0
-HEY CHRISTMAS TREE result4
-YOU SET US UP 0
-GET YOUR ASS TO MARS result1
-DO IT NOW modulo 9 4
-TALK TO THE HAND result1
-GET YOUR ASS TO MARS result2
-DO IT NOW modulo 4795 87
-TALK TO THE HAND result2
-GET YOUR ASS TO MARS result3
-DO IT NOW modulo 3978 221
-TALK TO THE HAND result3
-GET YOUR ASS TO MARS result4
-DO IT NOW modulo 5559 345
-TALK TO THE HAND result4
-YOU HAVE BEEN TERMINATED
 
-LISTEN TO ME VERY CAREFULLY modulo
-I NEED YOUR CLOTHES YOUR BOOTS AND YOUR MOTORCYCLE dividend
-I NEED YOUR CLOTHES YOUR BOOTS AND YOUR MOTORCYCLE divisor
-GIVE THESE PEOPLE AIR
-HEY CHRISTMAS TREE quotient
-YOU SET US UP 0
-HEY CHRISTMAS TREE remainder
-YOU SET US UP 0
-HEY CHRISTMAS TREE product
-YOU SET US UP 0
-GET TO THE CHOPPER quotient
-HERE IS MY INVITATION dividend
-HE HAD TO SPLIT divisor
-ENOUGH TALK
-GET TO THE CHOPPER product
-HERE IS MY INVITATION divisor
-YOU'RE FIRED quotient
-ENOUGH TALK
-GET TO THE CHOPPER remainder
-HERE IS MY INVITATION dividend
-GET DOWN product
-ENOUGH TALK
-I'LL BE BACK remainder
-HASTA LA VISTA, BABY
+କମ୍ପ୍ୟୁଟର_ଠିକଣା()
+
+```
+ତୁମର କମ୍ପ୍ୟୁଟର ନାମ ହେଉଛି: DESKTOP-MRVFB7Q
+ତୁମର କମ୍ପ୍ୟୁଟର ଠିକଣା ହେଉଛି: 172.108.101.51
+
+```
+
+
+### Print all the Network Information Regarding System that is being used
+Input
+```
+ମୁଦ୍ରଣ ("ନେଟୱର୍କ_ତଥ୍ୟ")
+```
+Output
+```
+['']
+['Windows IP Configuration']
+['']
+['   Host Name . . . . . . . . . . . . : DESKTOP-MRVFB7Q']
+['   Primary Dns Suffix  . . . . . . . : ']
+['   Node Type . . . . . . . . . . . . : Hybrid']
+['   IP Routing Enabled. . . . . . . . : No']
+['   WINS Proxy Enabled. . . . . . . . : No']
+['']
+['Ethernet adapter Ethernet:']
+['']
+['   Media State . . . . . . . . . . . : Media disconnected']
+['   Connection-specific DNS Suffix  . : ']
+['   Description . . . . . . . . . . . : Realtek PCIe FE Family Controller']
+['   Physical Address. . . . . . . . . : 58-8A-5A-14-F8-E4']
+['   DHCP Enabled. . . . . . . . . . . : Yes']
+['   Autoconfiguration Enabled . . . . : Yes']
+['']
+['Ethernet adapter Ethernet 3:']
+['']
+['   Connection-specific DNS Suffix  . : ']
+['   Description . . . . . . . . . . . : Remote NDIS based Internet Sharing Device']
+['   Physical Address. . . . . . . . . : EE-DB-27-4E-97-FB']
+['   DHCP Enabled. . . . . . . . . . . : Yes']
+['   Autoconfiguration Enabled . . . . : Yes']
+['   IPv6 Address. . . . . . . . . . . : 2409:4062:211c:401c:f0f1:3e90:1f62:d2f8(Preferred) ']
+['   Temporary IPv6 Address. . . . . . : 2409:4062:211c:401c:e053:f63a:1cc4:81fd(Preferred) ']
+['   Link-local IPv6 Address . . . . . : fe80::f0f1:3e90:1f62:d2f8%43(Preferred) ']
+['   IPv4 Address. . . . . . . . . . . : 192.168.103.82(Preferred) ']
+['   Subnet Mask . . . . . . . . . . . : 255.255.255.0']
+['   Lease Obtained. . . . . . . . . . : Thursday, 20 January 2022 12:26:10 pm']
+['   Lease Expires . . . . . . . . . . : Thursday, 20 January 2022 3:26:04 pm']
+['   Default Gateway . . . . . . . . . : fe80::6877:55ff:fe7e:3783%43']
+['                                       192.168.103.169']
+['   DHCP Server . . . . . . . . . . . : 192.168.103.169']
+['   DHCPv6 IAID . . . . . . . . . . . : 726564343']
+['   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-28-E3-27-AC-58-8A-5A-14-F8-E4']
+['   DNS Servers . . . . . . . . . . . : 192.168.103.169']
+['                                       2409:4062:211c:401c::32']
+['   NetBIOS over Tcpip. . . . . . . . : Enabled']
+['']
+['Wireless LAN adapter Local Area Connection* 1:']
+['']
+['   Media State . . . . . . . . . . . : Media disconnected']
+['   Connection-specific DNS Suffix  . : ']
+['   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter']
+['   Physical Address. . . . . . . . . : B2-52-16-32-7D-C7']
+['   DHCP Enabled. . . . . . . . . . . : Yes']
+['   Autoconfiguration Enabled . . . . : Yes']
+['']
+['Wireless LAN adapter Local Area Connection* 2:']
+['']
+['   Media State . . . . . . . . . . . : Media disconnected']
+['   Connection-specific DNS Suffix  . : ']
+['   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter #2']
+['   Physical Address. . . . . . . . . : C2-52-16-32-7D-C7']
+['   DHCP Enabled. . . . . . . . . . . : Yes']
+['   Autoconfiguration Enabled . . . . : Yes']
+['']
+['Wireless LAN adapter Wi-Fi:']
+['']
+['   Media State . . . . . . . . . . . : Media disconnected']
+['   Connection-specific DNS Suffix  . : ']
+['   Description . . . . . . . . . . . : Qualcomm QCA9377 802.11ac Wireless Adapter']
+['   Physical Address. . . . . . . . . : B2-52-DD-32-FD-53']
+['   DHCP Enabled. . . . . . . . . . . : Yes']
+['   Autoconfiguration Enabled . . . . : Yes']
+[]
+
+```
+### How to use ```ସାହାଯ୍ୟ()```
+
+Input
+
+
+```ମୁଦ୍ରଣ(ସାହାଯ୍ୟ('modules'))```
+Output
+
+
+```
+Please wait a moment while I gather a list of all available modules...
+
+2                   _testcapi           genericpath         quopri
+2d_list             _testconsole        getopt              random
+3                   _testimportmultiple getpass             random_
+And_or              _testinternalcapi   gettext             re
+Args_               _testmultiphase     glob                reprlib
+Delete_OSmod        _thread             graphlib            requests
+Dictionary          _threading_local    gzip                return
+Index_operator      _tkinter            hashlib             rlcompleter
+Input               _tracemalloc        heapq               runpy
+Math                _uuid               helpp               sched
+Method_OverRide     _virtualenv         hmac                scope_var
+Method_chaining     _warnings           html                sear
+Modules@            _weakref            http                secrets
+Multi_Level_inheritance _weakrefset         idlelib             select
+Multiple_Inheritance _winapi             idna                selectors
+Name                _xxsubinterpreters  if_else             set
+Nested              _zoneinfo           imaplib             setuptools
+OS_module_2         abc                 imghdr              shelve
+Quiz                abstract_class      imp                 shlex
+Read_file           aifc                import_             shutil
+Rock_Paper_Scisser  allalgo             importlib           signal
+TypeCast            antigravity         inb                 site
+Untitled-1          argparse            inheritans_poop     six
+__future__          array               inspect             slice
+_abc                ast                 io                  smtpd
+_aix_support        asynchat            ipaddress           smtplib
+_ast                asyncio             itertools           sndhdr
+_asyncio            asyncore            json                socket
+_bisect             atexit              keyword             socketserver
+_blake2             audioop             keyword_arg         soupsieve
+_bootlocale         base64              kwargs              sqlite3
+_bootsubprocess     bdb                 lib2to3             sre_compile
+_bz2                binascii            linecache           sre_constants
+_codecs             binhex              list_               sre_parse
+_codecs_cn          bisect              locale              ssl
+_codecs_hk          bs4                 logging             star_loop
+_codecs_iso2022     builtins            loops               stat
+_codecs_jp          bz2                 loos_for            statistics
+_codecs_kr          cProfile            lzma                string
+_codecs_tw          calendar            mailbox             stringprep
+_collections        car                 mailcap             struct
+_collections_abc    certifi             main                subprocess
+_compat_pickle      cgi                 marshal             sunau
+_compression        cgitb               math                super_class
+_contextvars        charset_normalizer  mimetypes           symbol
+_csv                chunk               mmap                symtable
+_ctypes             cmath               modulefinder        sys
+_ctypes_test        cmd                 modulesHelp         sysconfig
+_datetime           code                msilib              tabnanny
+_decimal            codecs              msvcrt              tarfile
+_distutils_hack     codeop              multiprocessing     telnetlib
+_dlib_pybind11      collections         nested_args         tempfile
+_elementtree        colorsys            nested_exmpl        test
+_functools          compileall          netrc               textwrap
+_hashlib            concurrent          nntplib             this
+_heapq              configparser        nt                  threading
+_imp                contextlib          ntpath              time
+_io                 contextvars         nturl2path          timeit
+_json               control_loop        numbers             tkinter
+_locale             copy                numpy               token
+_lsprof             copying_file        obj_car             tokenize
+_lzma               copyreg             odia                trace
+_markupbase         crypt               opcode              traceback
+_md5                csv                 open_file           tracemalloc
+_msi                ctypes              operator            tty
+_multibytecodec     curses              optparse            tuple_
+_multiprocessing    cv2                 os                  turtle
+_opcode             dataclasses         os_details          turtledemo
+_operator           datetime            os_module           types
+_osx_support        dateutil            pandas              typing
+_overlapped         dbm                 parser              unicodedata
+_peg_parser         decimal             pathlib             unittest
+_pickle             difflib             pdb                 urllib
+_py_abc             dis                 pickle              urllib3
+_pydecimal          distutils           pickletools         uu
+_pyio               dlib                pip                 uuid
+_queue              doctest             pipes               venv
+_random             email               pkg_resources       warnings
+_sha1               encodings           pkgutil             wave
+_sha256             ensurepip           platform            weakref
+_sha3               enum                plistlib            webbrowser
+_sha512             errno               poplib              wheel
+_signal             exception_          posixpath           winreg
+_sitebuiltins       faulthandler        pprint              winsound
+_socket             file_edit           profile             wsgiref
+_sqlite3            filecmp             pstats              xdrlib
+_sre                fileinput           pty                 xml
+_ssl                fnmatch             py_compile          xmlrpc
+_stat               format              pyclbr              xxsubtype
+_statistics         formatter           pydoc               zipapp
+_string             fractions           pydoc_data          zipfile
+_strptime           ftplib              pyexpat             zipimport
+_struct             function_           pyfiglet            zlib
+_symtable           functools           pytz                zoneinfo
+_testbuffer         gc                  queue               
+
+Enter any module name to get more help.  Or, type "modules spam" to search
+for modules whose name or summary contain the string "spam".
+
+None
+
+Process finished with exit code 0
 ```
 
 ### FizzBuzz Implementation
